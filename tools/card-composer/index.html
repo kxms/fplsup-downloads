@@ -5,8 +5,9 @@
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <meta name="description" content="Choose tools for a SIGMA fp L 3.02 SD card.">
   <title>fpLSup</title>
-  <link rel="stylesheet" href="styles.css">
-  <script src="composer.js" defer></script>
+  <link rel="stylesheet" href="styles.css?v=library-1">
+  <script src="card-library.js" defer></script>
+  <script src="composer.js?v=library-1" defer></script>
 </head>
 <body>
   <header class="bar">
@@ -22,7 +23,7 @@
     <section class="intro" aria-labelledby="title">
       <p class="model">SIGMA fp L <span>3.02</span></p>
       <h1 id="title" data-text="title">相机工具下载</h1>
-      <p class="intro-text" data-text="intro">选好功能并下载配置，再用你自己的 SIGMA 固件在电脑上生成 SD 卡包。</p>
+      <p class="intro-text" data-text="intro">导入本地卡包库，选好功能后下载对应的 SD 卡包。</p>
     </section>
     <div class="layout">
       <form id="composer" class="controls">
@@ -67,7 +68,13 @@
           <ul id="selected-tools"></ul>
           <p class="file"><span id="file-size"></span><span id="file-name"></span></p>
         </div>
-        <a id="download" class="button" data-text="download" aria-disabled="true">下载配置 JSON</a>
+        <div class="library-picker">
+          <label for="library-file" data-text="library">导入卡包库 ZIP</label>
+          <input id="library-file" type="file" accept=".zip,application/zip" aria-describedby="library-status">
+          <p class="note" id="library-status" role="status"></p>
+        </div>
+        <a id="download" class="button" data-text="download" aria-disabled="true">下载卡包 ZIP</a>
+        <p class="note"><a id="configuration" data-text="configuration">下载构建配置 JSON</a></p>
         <p id="mode-note" class="note"></p>
         <p class="note" data-text="testStatus">所有功能组合尚未全部完成实机验证。</p>
         <noscript>请启用 JavaScript 以选择卡包。 JavaScript is required to choose a card package.</noscript>

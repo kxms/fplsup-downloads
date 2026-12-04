@@ -7,6 +7,8 @@ python3 release/build_preview.py FPL_MAIN.bin dist --upstream FPSUP_CHECKOUT \
   --lut-offline SERVICES RUNTIME EMPTY_LIBRARY COLSHARE HOME_CARD MANAGER
 ```
 
+If you already have a local composer ZIP, import it on the website and download the selected SD card ZIP directly. A full local build can also be made into a library by zipping `packages.js` and `downloads/` together at the archive root.
+
 To build one card, save the selection JSON from the public composer and run this from the extracted source directory:
 
 ```sh
