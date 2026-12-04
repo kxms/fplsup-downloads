@@ -51,10 +51,6 @@ h2 { font-size: 1.125rem; margin: 0 0 14px; }
 .download li::before { color: var(--green); content: "✓"; font-weight: 750; }
 .file { display: flex; flex-wrap: wrap; gap: 3px 8px; align-items: baseline; padding-top: 14px; border-top: 1px solid var(--line); margin: 0 0 12px; color: var(--muted); font-size: .8125rem; }
 #file-name { overflow-wrap: anywhere; }
-.library-picker { display: grid; gap: 7px; margin-bottom: 14px; font-size: .875rem; }
-.library-picker label { font-weight: 650; }
-.library-picker input { max-width: 100%; font-size: .8125rem; }
-.library-picker .note { margin: 0; }
 .button { display: flex; justify-content: center; min-height: 47px; align-items: center; border-radius: 8px; background: var(--green); color: white; font-weight: 750; text-decoration: none; }
 .button:hover { background: var(--green-dark); }
 .button[aria-disabled="true"] { background: #53675c; cursor: default; }
