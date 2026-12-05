@@ -478,5 +478,245 @@ window.FPL_PACKAGES = {
     "file": "fplsup-302-fast-lut-desqueeze-zoom-flip-dev.zip",
     "bytes": 587654,
     "sha256": "b892f56ce15d0a61e791cf48f68d2770a4928bebcc3fc778273fcf853da34dd2"
+  },
+  "both-lut-adjustments-none": {
+    "file": "fplsup-302-both-lut-adjustments.zip",
+    "bytes": 474613,
+    "sha256": "ec3121b0ee1da9346a335c81cb18ae2870ded7a073c0f30f59c1770e51e13254"
+  },
+  "both-lut-adjustments-none-dev": {
+    "file": "fplsup-302-both-lut-adjustments-dev.zip",
+    "bytes": 484175,
+    "sha256": "1093320127e0c74808c6fc932f5eb248fe1c0e697e1c2229439756458bdec8f9"
+  },
+  "both-lut-adjustments-desqueeze": {
+    "file": "fplsup-302-both-lut-adjustments-desqueeze.zip",
+    "bytes": 579591,
+    "sha256": "e063f23b3ce382c1b75e1db37ffdc603ebe841ea81da7e3e7ea7559fbdd6b7c5"
+  },
+  "both-lut-adjustments-desqueeze-dev": {
+    "file": "fplsup-302-both-lut-adjustments-desqueeze-dev.zip",
+    "bytes": 589151,
+    "sha256": "d24256c5facd2874b4a8ff7e4e313e2372c3a9da3b515477195c3a0a2b742fb8"
+  },
+  "both-lut-adjustments-zoom": {
+    "file": "fplsup-302-both-lut-adjustments-zoom.zip",
+    "bytes": 579532,
+    "sha256": "76f713456697838421c89c552f127a9dfd7da69486cd6ddf1769b876607ae299"
+  },
+  "both-lut-adjustments-zoom-dev": {
+    "file": "fplsup-302-both-lut-adjustments-zoom-dev.zip",
+    "bytes": 589090,
+    "sha256": "6f142f3a8a9e5249223f038f30ab592420f7d6de683748796161c917dad06895"
+  },
+  "both-lut-adjustments-flip": {
+    "file": "fplsup-302-both-lut-adjustments-flip.zip",
+    "bytes": 580043,
+    "sha256": "0dbea4084c258fbe7a2b473174b91964969c76666bf59ff348acc00ccc62e90c"
+  },
+  "both-lut-adjustments-flip-dev": {
+    "file": "fplsup-302-both-lut-adjustments-flip-dev.zip",
+    "bytes": 589600,
+    "sha256": "fc413fa02eebea215024e89e5a5edcbbcc08996f9093f8c471f22ec3532efa46"
+  },
+  "both-lut-adjustments-desqueeze-zoom": {
+    "file": "fplsup-302-both-lut-adjustments-desqueeze-zoom.zip",
+    "bytes": 582662,
+    "sha256": "4e906181bf2d2c37383e5c27f619da479b53db3a59a40e61fc1fdc35dbe892b3"
+  },
+  "both-lut-adjustments-desqueeze-zoom-dev": {
+    "file": "fplsup-302-both-lut-adjustments-desqueeze-zoom-dev.zip",
+    "bytes": 592219,
+    "sha256": "3bb061ba871ff34f8be2d5a6e9526c248b47a5c4afb2d06ba522c06704754d03"
+  },
+  "both-lut-adjustments-desqueeze-flip": {
+    "file": "fplsup-302-both-lut-adjustments-desqueeze-flip.zip",
+    "bytes": 582891,
+    "sha256": "e768a115f5d72b74a86839922a829099b3560fe90584c352bdacf75b5a6d0810"
+  },
+  "both-lut-adjustments-desqueeze-flip-dev": {
+    "file": "fplsup-302-both-lut-adjustments-desqueeze-flip-dev.zip",
+    "bytes": 592447,
+    "sha256": "514687cb0b62c5d559f5fa518aa13bcf188c706b6c2bfbf7c459350b2e00602c"
+  },
+  "both-lut-adjustments-zoom-flip": {
+    "file": "fplsup-302-both-lut-adjustments-zoom-flip.zip",
+    "bytes": 583242,
+    "sha256": "debcec8d7e9ff082e8b85d2ae0341f7b0343eea2d1e4faaa595a31b051f87e89"
+  },
+  "both-lut-adjustments-zoom-flip-dev": {
+    "file": "fplsup-302-both-lut-adjustments-zoom-flip-dev.zip",
+    "bytes": 592799,
+    "sha256": "790c060a0a2f424b4bc0b1f557421c77254b541dd54d86fca13beecb14e070bf"
+  },
+  "both-lut-adjustments-desqueeze-zoom-flip": {
+    "file": "fplsup-302-both-lut-adjustments-desqueeze-zoom-flip.zip",
+    "bytes": 584297,
+    "sha256": "84d55f832dadb04b6b9584b853b7cc2ad23908e7573d876fd576d1385076f78c"
+  },
+  "both-lut-adjustments-desqueeze-zoom-flip-dev": {
+    "file": "fplsup-302-both-lut-adjustments-desqueeze-zoom-flip-dev.zip",
+    "bytes": 593853,
+    "sha256": "8f26da78c838fa11732ac4ef5318a454988b5e9cf56ba1a111f4a1cb58ff3926"
+  },
+  "instant-lut-adjustments-none": {
+    "file": "fplsup-302-instant-lut-adjustments.zip",
+    "bytes": 473563,
+    "sha256": "d3ec68053662164d920b2af56eabefb2f259a93f72875d4deb47ec51aeed30c4"
+  },
+  "instant-lut-adjustments-none-dev": {
+    "file": "fplsup-302-instant-lut-adjustments-dev.zip",
+    "bytes": 483128,
+    "sha256": "d473bb886a2c6efa64a865f49ac356064f73a7782813607f6d7d5a9556ce0bca"
+  },
+  "instant-lut-adjustments-desqueeze": {
+    "file": "fplsup-302-instant-lut-adjustments-desqueeze.zip",
+    "bytes": 578574,
+    "sha256": "40f3932dd52848b463d70a9eea5fc1e754b20b55212d022cba10c6c71ef114ef"
+  },
+  "instant-lut-adjustments-desqueeze-dev": {
+    "file": "fplsup-302-instant-lut-adjustments-desqueeze-dev.zip",
+    "bytes": 588129,
+    "sha256": "57264f5231a6edf32ccceac26a3178142c05d3bce25b862caa5201cf7de71789"
+  },
+  "instant-lut-adjustments-zoom": {
+    "file": "fplsup-302-instant-lut-adjustments-zoom.zip",
+    "bytes": 578510,
+    "sha256": "f02368f6ce1616610116087687fc92c9869cdbdbce4c3d9a3ede5e48c37fed2d"
+  },
+  "instant-lut-adjustments-zoom-dev": {
+    "file": "fplsup-302-instant-lut-adjustments-zoom-dev.zip",
+    "bytes": 588066,
+    "sha256": "12db76b41dcc7583171bedf1bdbc04fc82c9d7eea771737c088607d56e9c07bc"
+  },
+  "instant-lut-adjustments-flip": {
+    "file": "fplsup-302-instant-lut-adjustments-flip.zip",
+    "bytes": 579023,
+    "sha256": "62936ad98aa2d27e29a30bc64b5698683448b9b7a25ea5c7d4d58be83752b4d2"
+  },
+  "instant-lut-adjustments-flip-dev": {
+    "file": "fplsup-302-instant-lut-adjustments-flip-dev.zip",
+    "bytes": 588579,
+    "sha256": "5a15e6f75f149e089db294e007d4f6e8a25ecec8f76f2ec920efe6e96ed6535f"
+  },
+  "instant-lut-adjustments-desqueeze-zoom": {
+    "file": "fplsup-302-instant-lut-adjustments-desqueeze-zoom.zip",
+    "bytes": 579849,
+    "sha256": "1a183833338ba039bfd5c69e6f2fd933b8d042c9e2d388ea31e2d513497260bc"
+  },
+  "instant-lut-adjustments-desqueeze-zoom-dev": {
+    "file": "fplsup-302-instant-lut-adjustments-desqueeze-zoom-dev.zip",
+    "bytes": 589408,
+    "sha256": "e9584f322fefa51655319cc52775d32398d6ee5be9fb485fdfc8c39a4d8b731e"
+  },
+  "instant-lut-adjustments-desqueeze-flip": {
+    "file": "fplsup-302-instant-lut-adjustments-desqueeze-flip.zip",
+    "bytes": 580084,
+    "sha256": "e7686023703b51e21db57f8acca33c4340ece73defdcbfe8758bf51cac4b47ee"
+  },
+  "instant-lut-adjustments-desqueeze-flip-dev": {
+    "file": "fplsup-302-instant-lut-adjustments-desqueeze-flip-dev.zip",
+    "bytes": 589640,
+    "sha256": "1a6a5bf2c1ac3bf67d84cef6c01e994b6992fa94d415be4569249347291749c9"
+  },
+  "instant-lut-adjustments-zoom-flip": {
+    "file": "fplsup-302-instant-lut-adjustments-zoom-flip.zip",
+    "bytes": 580420,
+    "sha256": "d488ec3f89378ef5730f46fe29343a5e6c5d72c745f625c287d554b84c8bffb8"
+  },
+  "instant-lut-adjustments-zoom-flip-dev": {
+    "file": "fplsup-302-instant-lut-adjustments-zoom-flip-dev.zip",
+    "bytes": 589977,
+    "sha256": "c0751d96e218a93ffbfa45382acdbdfded187c46e186352541ed9dbaa61045dd"
+  },
+  "instant-lut-adjustments-desqueeze-zoom-flip": {
+    "file": "fplsup-302-instant-lut-adjustments-desqueeze-zoom-flip.zip",
+    "bytes": 583295,
+    "sha256": "36d2ed4288dae27561bef0b174cac000b7f770d94f3d9d4fc5b7ea6fbd3e0caa"
+  },
+  "instant-lut-adjustments-desqueeze-zoom-flip-dev": {
+    "file": "fplsup-302-instant-lut-adjustments-desqueeze-zoom-flip-dev.zip",
+    "bytes": 592852,
+    "sha256": "d6983494127a8520b91d20fc33d46ba1643f119ba4bd75b925952b56c9335b34"
+  },
+  "fast-lut-adjustments-none": {
+    "file": "fplsup-302-fast-lut-adjustments.zip",
+    "bytes": 474292,
+    "sha256": "dc534b3e058489dd880e4e717e2bc8a244c32c25ea5c87e17c2356a92582aeef"
+  },
+  "fast-lut-adjustments-none-dev": {
+    "file": "fplsup-302-fast-lut-adjustments-dev.zip",
+    "bytes": 483863,
+    "sha256": "62bd7e426dc17085c1b6200b84d16a856fa937c4b7dcc3ec9ebf263faeccdb46"
+  },
+  "fast-lut-adjustments-desqueeze": {
+    "file": "fplsup-302-fast-lut-adjustments-desqueeze.zip",
+    "bytes": 579301,
+    "sha256": "c35d427c23752942c8d5f5dc45bcc1d33330df421e61d7a1f289d299eb3006af"
+  },
+  "fast-lut-adjustments-desqueeze-dev": {
+    "file": "fplsup-302-fast-lut-adjustments-desqueeze-dev.zip",
+    "bytes": 588854,
+    "sha256": "ed0868d4664aa8b7d3c56945580491dacc58338eb2952177ef2cce894007dc27"
+  },
+  "fast-lut-adjustments-zoom": {
+    "file": "fplsup-302-fast-lut-adjustments-zoom.zip",
+    "bytes": 579242,
+    "sha256": "0690b3cfde87aab8757942a26119cade6145aeb54d8a341830038b71355d0427"
+  },
+  "fast-lut-adjustments-zoom-dev": {
+    "file": "fplsup-302-fast-lut-adjustments-zoom-dev.zip",
+    "bytes": 588795,
+    "sha256": "1308fed08811e36e9f3af1855443f88064c4690fbd048eeef715cdf1191f1004"
+  },
+  "fast-lut-adjustments-flip": {
+    "file": "fplsup-302-fast-lut-adjustments-flip.zip",
+    "bytes": 579746,
+    "sha256": "42ceb75090123b2cffaf25fb22c92ed427c67728058c9cee76f71b21c7f1f93b"
+  },
+  "fast-lut-adjustments-flip-dev": {
+    "file": "fplsup-302-fast-lut-adjustments-flip-dev.zip",
+    "bytes": 589300,
+    "sha256": "fd25caa3ceb5308bc5587bcecd0eaf83a3d6be882c89c35ddfbecb0e6b982bff"
+  },
+  "fast-lut-adjustments-desqueeze-zoom": {
+    "file": "fplsup-302-fast-lut-adjustments-desqueeze-zoom.zip",
+    "bytes": 582365,
+    "sha256": "487580a1eeb5457c8222c3483c4710c75d34c098940627e6aa384194bbd41d99"
+  },
+  "fast-lut-adjustments-desqueeze-zoom-dev": {
+    "file": "fplsup-302-fast-lut-adjustments-desqueeze-zoom-dev.zip",
+    "bytes": 591922,
+    "sha256": "edf8369bb0c4d7c6c63d07cddef18512081fcad082833866ba6722672a78b454"
+  },
+  "fast-lut-adjustments-desqueeze-flip": {
+    "file": "fplsup-302-fast-lut-adjustments-desqueeze-flip.zip",
+    "bytes": 582606,
+    "sha256": "b2857508b5bd6525c9775e5910e1a78417d5cdda4c5b671c1c253b190dae6eab"
+  },
+  "fast-lut-adjustments-desqueeze-flip-dev": {
+    "file": "fplsup-302-fast-lut-adjustments-desqueeze-flip-dev.zip",
+    "bytes": 592161,
+    "sha256": "91c347561ce5a29380c9c49f80e64072d4d7f12c5ef5ac24aecbdc6fb1cdb124"
+  },
+  "fast-lut-adjustments-zoom-flip": {
+    "file": "fplsup-302-fast-lut-adjustments-zoom-flip.zip",
+    "bytes": 582950,
+    "sha256": "f35a50214aa7830319df3ce2862d52f878f71e40bcf7970733e43c4e3d3e35a5"
+  },
+  "fast-lut-adjustments-zoom-flip-dev": {
+    "file": "fplsup-302-fast-lut-adjustments-zoom-flip-dev.zip",
+    "bytes": 592505,
+    "sha256": "435f03115d1cca1c78d9ddbc313f5bd419adb6062040efac29a40e23bb795a7a"
+  },
+  "fast-lut-adjustments-desqueeze-zoom-flip": {
+    "file": "fplsup-302-fast-lut-adjustments-desqueeze-zoom-flip.zip",
+    "bytes": 584018,
+    "sha256": "d579f8bf00fa960eeb8a90aa168925716006780c17e755a4d87dd3573b66d43a"
+  },
+  "fast-lut-adjustments-desqueeze-zoom-flip-dev": {
+    "file": "fplsup-302-fast-lut-adjustments-desqueeze-zoom-flip-dev.zip",
+    "bytes": 593575,
+    "sha256": "398296174a9b53992f35dc5d38ca6aeadab385262774be7adcf7bb0cbdb91979"
   }
 };
