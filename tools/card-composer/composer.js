@@ -9,7 +9,7 @@
       lutDesc: "机内导入和转换 .cube，在 COLOR 菜单选择。",
       desqueeze: "反挤压", desqueezeDesc: "按 1.33×、1.6× 或 2× 校正取景比例，照片和视频保留镜头的压缩比例。",
       zoom: "放大", zoomDesc: "单指轻点放大取景画面。",
-      flip: "屏幕镜像／翻转", flipDesc: "180° 及 180°＋镜像可能使取景异常。",
+      flip: "屏幕镜像／翻转", flipDesc: "镜像、旋转 180°，或同时应用两种效果。",
       usb: "USB 开发工具", devDesc: "查看槽位状态、热加载模块、卸载并回收槽位。",
       package: "所选卡包", download: "下载 ZIP", unavailable: "卡包暂不可用",
       chooseStartup: "请选择一种启动方式",
@@ -32,7 +32,7 @@
       lutDesc: "Import and convert .cube files on camera, then select them in COLOR.",
       desqueeze: "Desqueeze", desqueezeDesc: "Correct live view at 1.33×, 1.6× or 2×. Photos and videos keep the lens’s squeezed aspect ratio.",
       zoom: "Tap to Zoom", zoomDesc: "Tap the screen with one finger to magnify live view.",
-      flip: "Screen Mirror / Flip", flipDesc: "180° and 180° + Mirror may disrupt live view.",
+      flip: "Screen Mirror / Flip", flipDesc: "Mirror the display, rotate it 180°, or apply both.",
       usb: "USB developer tools", devDesc: "Check slots, hot-load modules, and unload and reclaim slots.",
       package: "Your package", download: "Download ZIP", unavailable: "Package unavailable",
       chooseStartup: "Choose a startup mode",
@@ -77,7 +77,7 @@
     document.querySelector("#file-name").textContent = pkg ? pkg.file : "";
     document.querySelector("#file-size").textContent = pkg ? `${Math.ceil(pkg.bytes / 1024)} KB` : "";
     if (pkg) {
-      button.href = `downloads/${pkg.file}?v=preview-2`;
+      button.href = `downloads/${pkg.file}?v=preview-3`;
       button.download = pkg.file;
     } else {
       button.removeAttribute("href");
