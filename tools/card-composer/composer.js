@@ -12,6 +12,7 @@
       desqueeze: "反挤压", desqueezeDesc: "按 1.33×、1.6× 或 2× 校正取景比例，照片和视频保留镜头的压缩比例。",
       zoom: "放大", zoomDesc: "单指轻点放大取景画面。",
       flip: "屏幕镜像／翻转", flipDesc: "镜像、旋转 180°，或同时应用两种效果。",
+      hdr: "Ultra HDR 照片", hdrDesc: "支持 61 MP Fine。可只存 HDR JPG，或同时保存 DNG。",
       usb: "USB 开发工具", devDesc: "查看槽位状态、热加载模块、卸载并回收槽位。",
       package: "所选卡包", download: "下载 ZIP", unavailable: "卡包暂不可用",
       chooseStartup: "请选择一种启动方式",
@@ -20,6 +21,7 @@
       installThree: "正常开机后，按所选功能的说明操作。",
       installLut: "正常开机后，在「系统」最后一页之后的 fpSup 页面打开 LUT Manager。",
       displayHelp: "显示功能随卡开机加载，可在 STILL 模式的 Tools 菜单调整。",
+      hdrHelp: "在 STILL 设为 61 MP（9.5K、3:2），从画质菜单选 HDR 或 DNG+H。",
       instantNote: "首次从 SD 卡加载。正常关机再开机后，才使用瞬间启动。",
       fastNote: "首次成功启动后正常关机，保存冷启动缓存。需要恢复时，包内提供对应步骤。",
       bothNote: "首次成功开机后正常关机，为热启动和冷启动做好准备。",
@@ -37,6 +39,7 @@
       desqueeze: "Desqueeze", desqueezeDesc: "Correct live view at 1.33×, 1.6× or 2×. Photos and videos keep the lens’s squeezed aspect ratio.",
       zoom: "Tap to Zoom", zoomDesc: "Tap the screen with one finger to magnify live view.",
       flip: "Screen Mirror / Flip", flipDesc: "Mirror the display, rotate it 180°, or apply both.",
+      hdr: "Ultra HDR Photos", hdrDesc: "Supports 61 MP Fine. Save an HDR JPEG on its own or with a DNG.",
       usb: "USB developer tools", devDesc: "Check slots, hot-load modules, and unload and reclaim slots.",
       package: "Your package", download: "Download ZIP", unavailable: "Package unavailable",
       chooseStartup: "Choose a startup mode",
@@ -45,6 +48,7 @@
       installThree: "Power on normally and follow the instructions for your selected tools.",
       installLut: "Power on normally. Find LUT Manager on the fpSup page after the last SYSTEM page.",
       displayHelp: "Display tools load from the card at power-on. Adjust them on the STILL Tools menu.",
+      hdrHelp: "In STILL, set 61 MP (9.5K, 3:2) and choose HDR or DNG+H in Image Quality.",
       instantNote: "The first boot loads from the SD card. Instant Start takes effect on a normal power-switch restart.",
       fastNote: "Shut down normally after the first successful boot to save the cold-start cache. Recovery steps are included.",
       bothNote: "Shut down normally after the first successful boot to prepare both startup paths.",
@@ -56,10 +60,14 @@
   const button = document.querySelector("#download");
   const available = window.FPL_PACKAGES || {};
   const hasLutAdjustments = Object.keys(available).some((key) => key.includes("-lut-adjustments-"));
+  const hasHdr = Object.keys(available).some((key) => key.endsWith("-uhdr") || key.includes("-uhdr-"));
   const originalLut = form.elements.lut;
   const newLut = form.elements.lut_adjustments;
+  const hdrBox = form.elements.hdr;
   document.querySelector("#lut-adjustments-option").hidden = !hasLutAdjustments;
   newLut.disabled = !hasLutAdjustments;
+  document.querySelector("#hdr-option").hidden = !hasHdr;
+  hdrBox.disabled = !hasHdr;
   let language = "zh";
 
   function update(event) {
@@ -71,10 +79,11 @@
     const starts = ["instant", "fast"].filter((name) => form.elements[name].checked);
     const boot = starts.length === 2 ? "both" : starts[0];
     const display = ["desqueeze", "zoom", "flip"].filter((name) => form.elements[name].checked);
+    const hdr = hasHdr && hdrBox.checked;
     const developer = form.elements.developer.checked;
     const lutKey = hasLutAdjustments && newLut.checked ? "lut-adjustments" : originalLut.checked ? "lut" : "none";
     const lutLabel = {lut: t.lutOriginal, "lut-adjustments": t.lutAdjustments}[lutKey];
-    const key = [boot, lutKey, display.join("-") || "none", ...(developer ? ["dev"] : [])].join("-");
+    const key = [boot, lutKey, display.join("-") || "none", ...(hdr ? ["uhdr"] : []), ...(developer ? ["dev"] : [])].join("-");
     const pkg = available[key];
     document.documentElement.lang = language === "zh" ? "zh-CN" : "en";
     document.querySelectorAll("[data-text]").forEach((el) => { el.textContent = t[el.dataset.text]; });
@@ -83,6 +92,7 @@
     });
     const list = [...starts.map((name) => t[name]), ...(lutLabel ? [lutLabel] : []),
       ...display.map((name) => t[name]),
+      ...(hdr ? [t.hdr] : []),
       ...(developer ? [t.usb] : [])];
     document.querySelector("#selected-tools").replaceChildren(...list.map((label) => {
       const li = document.createElement("li");
@@ -92,7 +102,7 @@
     document.querySelector("#file-name").textContent = pkg ? pkg.file : "";
     document.querySelector("#file-size").textContent = pkg ? `${Math.ceil(pkg.bytes / 1024)} KB` : "";
     if (pkg) {
-      button.href = `downloads/${pkg.file}?v=preview-4`;
+      button.href = `downloads/${pkg.file}`;
       button.download = pkg.file;
     } else {
       button.removeAttribute("href");
@@ -103,6 +113,8 @@
     document.querySelector("#mode-note").textContent = t[`${boot}Note`] || "";
     document.querySelector("#display-help").hidden = !display.length;
     document.querySelector("#display-help").textContent = t.displayHelp;
+    document.querySelector("#hdr-help").hidden = !hdr;
+    document.querySelector("#hdr-help").textContent = t.hdrHelp;
     document.querySelector("[data-text=installThree]").textContent = lutLabel ? t.installLut : t.installThree;
     document.querySelector("#readme").href = language === "zh" ? "README.zh-CN.md" : "README.en.md";
   }

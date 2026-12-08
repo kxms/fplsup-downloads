@@ -1,13 +1,7 @@
-# fpLSup v0.1.0-preview.4
+# fpLSup v0.1.0-preview.5
 
-适用于 **SIGMA fp L 3.02**。下载页可选原版 LUT 或新版 LUT。两项都取消时，卡包不含 LUT。
+适用于 **SIGMA fp L 3.02**。组合页新增可选「Ultra HDR 照片」，支持 61 MP Fine。HDR 只存 JPG，DNG+H 同时存 JPG 和 DNG。所有功能组合尚未全部完成实机验证。
 
-新版 LUT 支持相机原厂的影调、对比度、锐度和饱和度调节。所有功能组合尚未全部完成实机验证。
+**SIGMA fp L 3.02**. Ultra HDR Photos is an optional feature for 61 MP Fine. HDR saves a JPEG, and DNG+H saves the JPEG and a DNG. Some feature combinations still need camera testing.
 
-[新版 LUT 使用说明](README.zh-CN.md#新版-lut)
-
-**SIGMA fp L 3.02**. The composer offers the original and new LUT versions. Clear both boxes for a package without LUT.
-
-The new LUT version supports the camera’s built-in Tone, contrast, sharpness, and saturation controls. Some feature combinations still need camera testing.
-
-[New LUT instructions](README.en.md#new-lut) · [Source commit](https://github.com/kxms/fplsup/commit/f6144651dc6ac3c8d6bae093caa1a480981c79bb)
+[使用说明](README.zh-CN.md) · [Instructions](README.en.md) · [Source commit](https://github.com/kxms/fplsup/commit/4348705f8ab24b10729e4ddd65488868bda68db8)
