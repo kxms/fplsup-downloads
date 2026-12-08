@@ -3,3 +3,4 @@ f942f159172093b65b4eeb2e0a15abcab60f1b1d2125641afc9e177f8d4d64b8  fpLSup-v0.1.0-
 e4a05e6f6c8fcc4276077336c86a51344d188ef359d8ee5b047b995f2b256046  fpLSup-v0.1.0-preview.3-source.zip
 1af447b4f3dafbd2f87d6a652b460ba9d1e6139dfc74e7fa11b273bafc2b2719  fpLSup-v0.1.0-preview.4-source.zip
 3e542dd5fd620169162a4a0526b9e4511aa543a606d15488f5de8f89a0d5b259  fpLSup-v0.1.0-preview.5-source.zip
+97687c06842ad53ba30c6888386c2d6b6de56b6960ce8ae42645e3e07fddd6cd  fpLSup-v0.1.0-preview.6-source.zip
