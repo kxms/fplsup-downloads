@@ -1,7 +1,7 @@
-# fpLSup v0.1.0-preview.7
+# fpLSup v0.1.0-preview.8
 
-适用于 **SIGMA fp L 3.02**。现有可选「Ultra HDR 照片」支持 61 MP Fine 的 HDR 和 DNG+H。在「系统 → fpSup → HDR Strength」可选 Mild、Bright 或 Strong。此版修复部分镜头校正条件下增益图与 JPEG 的边缘错位。原版和新版 LUT 卡包都附带暖黄色 Amber17Unit，输入范围预设为 0–1。所有功能组合尚未全部完成实机验证。
+适用于 **SIGMA fp L 3.02**。在「照片功能」下可单独勾选 Ultra HDR 或混合变焦，也可两项同时使用。原版和新版 LUT 均可选，USB 工具按需添加。
 
-For **SIGMA fp L 3.02**. The optional Ultra HDR Photos feature supports HDR and DNG+H at 61 MP Fine. Choose Mild, Bright or Strong under SYSTEM → fpSup → HDR Strength. This update fixes gain map alignment near image edges for an additional lens correction configuration. Both LUT variants include the warm yellow Amber17Unit sample, preset to a 0–1 input range. Some feature combinations still need camera testing.
+For **SIGMA fp L 3.02**. Under Photo features, choose Ultra HDR, Hybrid Zoom or both. Select either LUT version and optionally include USB tools.
 
-[使用说明](README.zh-CN.md) · [Instructions](README.en.md) · [Source commit](https://github.com/kxms/fplsup/commit/dd55167664584a58a46fb3728baa9247e629abe6)
+[使用说明](README.zh-CN.md) · [Instructions](README.en.md) · [Photo features source](fpLSup-v0.1.0-preview.8-source.zip) · [Other packages](fpLSup-v0.1.0-preview.7-source.zip)

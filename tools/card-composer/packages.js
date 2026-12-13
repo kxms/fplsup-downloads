@@ -1438,5 +1438,65 @@ window.FPL_PACKAGES = {
     "file": "fplsup-302-fast-lut-adjustments-desqueeze-zoom-flip-uhdr-dev.zip",
     "bytes": 679768,
     "sha256": "15842b9de51c063970b60de2efa38654a15062217e5a6c47aa70896fc5f8728b"
+  },
+  "photo-hdr-lut": {
+    "file": "fplsup-302-photo-hdr-lut.zip",
+    "bytes": 717380,
+    "sha256": "23e6534fcb8307e6afc24565a3e5a745ece77ecd4db0a9c561b0fbe5061e504a"
+  },
+  "photo-hdr-lut-dev": {
+    "file": "fplsup-302-photo-hdr-lut-dev.zip",
+    "bytes": 728419,
+    "sha256": "8803f6ddb973e2b98ae1558a578b8a4f534a7be6658bd27d5687a9a4fed3080f"
+  },
+  "photo-hdr-lut-adjustments": {
+    "file": "fplsup-302-photo-hdr-lut-adjustments.zip",
+    "bytes": 723293,
+    "sha256": "2c4312240af90148372658ecd20fb0661add6e71efdc1915deab4b6785f55762"
+  },
+  "photo-hdr-lut-adjustments-dev": {
+    "file": "fplsup-302-photo-hdr-lut-adjustments-dev.zip",
+    "bytes": 734329,
+    "sha256": "54a766a0441e2a3df940b0ff4fc713ad5e67fe5f7743cfa742f409f1d4f31fed"
+  },
+  "photo-hybrid-lut": {
+    "file": "fplsup-302-photo-hybrid-lut.zip",
+    "bytes": 714030,
+    "sha256": "1e34140907f36478c304745a8e5655a151c4a3410232c9929ced7088f0f4f608"
+  },
+  "photo-hybrid-lut-dev": {
+    "file": "fplsup-302-photo-hybrid-lut-dev.zip",
+    "bytes": 725070,
+    "sha256": "25b30d507fc784e09b8de0c52ab49f793313ae66fd16c19717ef7f14e2660573"
+  },
+  "photo-hybrid-lut-adjustments": {
+    "file": "fplsup-302-photo-hybrid-lut-adjustments.zip",
+    "bytes": 719943,
+    "sha256": "9ff33fd983e66a00ca77edbf0dba9f6b3a16d075f5aecf997da18a2bc54326a5"
+  },
+  "photo-hybrid-lut-adjustments-dev": {
+    "file": "fplsup-302-photo-hybrid-lut-adjustments-dev.zip",
+    "bytes": 730981,
+    "sha256": "792ce3989717abac1819b4f80adf7379a7816adb5eefae2e3597f586907efe4b"
+  },
+  "photo-both-lut": {
+    "file": "fplsup-302-photo-both-lut.zip",
+    "bytes": 718855,
+    "sha256": "441a6bf048d8976a414419ff9e2785d28799c1caafc2cee872463760ddb9b873"
+  },
+  "photo-both-lut-dev": {
+    "file": "fplsup-302-photo-both-lut-dev.zip",
+    "bytes": 729900,
+    "sha256": "9add9a5e571800fc74aaa84797d8eee2f18347db55cc33a2b586fd51db01d30b"
+  },
+  "photo-both-lut-adjustments": {
+    "file": "fplsup-302-photo-both-lut-adjustments.zip",
+    "bytes": 724772,
+    "sha256": "1dd3c4a555a334059675db54f44f789170ebd7eec8b5f5dd650e09180b9b5e64"
+  },
+  "photo-both-lut-adjustments-dev": {
+    "file": "fplsup-302-photo-both-lut-adjustments-dev.zip",
+    "bytes": 735802,
+    "sha256": "b3ab2bd0fea8f5f4faf89be47d1d1047f4c80dc55e6ccefe07f41966e0e82fe4"
   }
 };
