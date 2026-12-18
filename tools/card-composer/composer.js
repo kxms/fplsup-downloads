@@ -136,7 +136,7 @@
     document.querySelector("#file-name").textContent = pkg ? pkg.file : "";
     document.querySelector("#file-size").textContent = pkg ? `${Math.ceil(pkg.bytes / 1024)} KB` : "";
     document.querySelector("[data-text=source]").href = mode
-      ? "fpLSup-v0.1.0-preview.10-source.zip" : "fpLSup-v0.1.0-preview.7-source.zip";
+      ? "fpLSup-v0.1.0-preview.11-source.zip" : "fpLSup-v0.1.0-preview.7-source.zip";
     if (pkg) {
       button.href = `downloads/${pkg.file}`;
       button.download = pkg.file;
